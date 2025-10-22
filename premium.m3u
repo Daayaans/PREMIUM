@@ -1,7 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Daayaans/Logos/main/laliga2d1_ec411c.png" group-title="LA LIGA 2D",La Liga 2D (1)
-http://iptv.premiumstore.biz:8080/UCdRV8GG7A/P8MvVF8Zn5dY/243096
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Daayaans/Logos/main/laliga2d1_ec411c.png" group-title="LA LIGA 2D",La Liga 2D (2)
-http://iptv.premiumstore.biz:8080/UCdRV8GG7A/P8MvVF8Zn5dY/249009
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Daayaans/Logos/main/copabiobio_439419.png" group-title="LA LIGA 2D",Copa BIO BIO
-http://iptv.premiumstore.biz:8080/UCdRV8GG7A/P8MvVF8Zn5dY/208040
+http://45.181.122.46:8090/play/a00i
